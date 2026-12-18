@@ -31,12 +31,7 @@ redirect_from:
 
 <!-- CONTRIBUTIONS:START -->
 
-_最近更新：2026-12-17_
-
-- **[NianJiuZst/openmeta-cli](https://github.com/NianJiuZst/openmeta-cli)** —— OpenMeta CLI - Autonomous, local-first open source contribution agent for developers
-  - [PR #51](https://github.com/NianJiuZst/openmeta-cli/pull/51)：docs: add OpenMeta contributor community to README
-  - [PR #49](https://github.com/NianJiuZst/openmeta-cli/pull/49)：fix(agent): use post-fetch star filter and improve result diversity
-  - [PR #48](https://github.com/NianJiuZst/openmeta-cli/pull/48)：feat(agent): improve issue discovery quality and diversity
+_最近更新：2026-12-18_
 
 - **[mohitkumhar/business-ai-agent](https://github.com/mohitkumhar/business-ai-agent)** —— (无描述)
   - [PR #756](https://github.com/mohitkumhar/business-ai-agent/pull/756)：Fix: Rank top products by business value instead of stock count in api_top_products
