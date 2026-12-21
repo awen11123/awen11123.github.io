@@ -31,7 +31,7 @@ redirect_from:
 
 <!-- CONTRIBUTIONS:START -->
 
-_最近更新：2026-12-20_
+_最近更新：2026-12-21_
 
 - **[mohitkumhar/business-ai-agent](https://github.com/mohitkumhar/business-ai-agent)** —— (无描述)
   - [PR #756](https://github.com/mohitkumhar/business-ai-agent/pull/756)：Fix: Rank top products by business value instead of stock count in api_top_products
